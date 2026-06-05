@@ -1,0 +1,29 @@
+{
+  "baseUrl": "http://inpose.co:7700",
+  "feedClusters": [
+    {
+      "feedId": 1001,
+      "index": 1,
+      "clusterId": 10,
+      "modelId": 1
+    },
+    {
+      "feedId": 1002,
+      "index": 2,
+      "clusterId": 10,
+      "modelId": 2
+    }
+  ],
+  "recruitClusters": [
+    {
+      "recruitId": 2001,
+      "clusterId": 10,
+      "modelId": 1
+    },
+    {
+      "recruitId": 2002,
+      "clusterId": 11,
+      "modelId": 2
+    }
+  ]
+}
